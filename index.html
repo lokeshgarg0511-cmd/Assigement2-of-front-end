@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⛅ Async Weather Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title"> ⛅ Async Weather Tracker </h1>
+
+
+        <div class="wrapper">
+            <!-- left box -->
+            <div class="card">
+                <h1>Search city</h1>
+                <input tupe="text" id="cityInput" placeholder="enter city name">
+                <button onclick="getWeather()">Search</button>
+                <br>
+
+                <div class=" history">
+                    <h3> search history </h3>
+                    <div id="historyList"></div>
+
+                </div>
+            </div>
+            <!-- right box -->
+            <div class="card weather-information">
+                <h1> weather information</h1>
+                <div id="weatherResult"></div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
